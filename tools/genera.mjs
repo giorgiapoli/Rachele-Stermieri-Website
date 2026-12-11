@@ -465,7 +465,7 @@ generate.push(pagina({
 </section>
 ${CALCOLATORE}
 <section class="banda">
-  <div class="banda-foto" aria-hidden="true"><img src="${b}img/rachele-posa.jpg" alt="" width="977" height="1610" loading="lazy"></div>
+  <div class="banda-foto" aria-hidden="true"><img src="${b}img/rachele-primo-piano.jpg" alt="" width="983" height="983" loading="lazy"></div>
   <div class="contenitore banda-testo">
     <h2 class="compare">Ogni progetto inizia da <em>una conversazione.</em></h2>
     <p class="compare d1">Raccontami cosa desideri realizzare: insieme possiamo iniziare a costruire un percorso.</p>

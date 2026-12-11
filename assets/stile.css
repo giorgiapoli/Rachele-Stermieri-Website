@@ -933,3 +933,19 @@ body.home.menu-aperto .apri-menu span{background:transparent}
   .scorri-tabella td:first-child{padding-left:8px}
   .scorri-tabella thead th{font-size:9.5px}
 }
+/* Primo piano nella fascia finale */
+.banda-foto img{object-position:50% 38%}
+.banda-foto::after{content:"";position:absolute;inset:0;background:rgba(0,67,108,.22);mix-blend-mode:multiply}
+@media (max-width:900px){.banda-foto img{object-position:50% 30%}}
+.banda-foto img{object-position:8% 38%}
+@media (max-width:900px){.banda-foto img{object-position:18% 28%}}
+/* Fascia finale su telefono e tablet: foto sopra, testo sotto */
+@media (max-width:900px){
+  .banda{display:flex;flex-direction:column}
+  .banda::before{display:none}
+  .banda-foto{position:relative;inset:auto;width:100%;height:340px;opacity:1;overflow:hidden;z-index:0;order:-1;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+  .banda-foto img{object-position:50% 30%}
+  .banda-testo{position:relative;z-index:1;padding-top:0;margin-top:-44px;padding-bottom:64px}
+}
+@media (min-width:600px) and (max-width:900px){.banda-foto{height:420px}.banda-foto img{object-position:50% 28%}}
+@media (max-width:900px){.banda-foto::after{display:none}}
