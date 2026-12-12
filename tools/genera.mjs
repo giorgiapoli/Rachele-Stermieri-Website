@@ -429,10 +429,10 @@ generate.push(pagina({
   percorso: '', classe: 'home', script: ['calcolatore.js'],
   titolo: 'Rachele Stermieri · Consulente finanziaria — I tuoi progetti meritano un piano',
   descrizione: 'Rachele Stermieri, consulente finanziaria. Risparmio, investimenti, previdenza, protezione, mutui e pianificazione patrimoniale: un percorso costruito intorno a te, in presenza e online.',
-  stato: `\n<link rel="preload" as="image" href="img/rachele-ritratto.jpg">\n<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Rachele Stermieri · Consulente finanziaria","url":"${DOMINIO}/","telephone":"${TELEFONO}","email":"rachele.stermieri@bancamediolanum.it","image":"${DOMINIO}/img/rachele-ritratto.jpg","areaServed":"IT","slogan":"I tuoi progetti meritano un piano."}</script>`,
+  stato: `\n<link rel="preload" as="image" href="img/rachele-primo-piano.jpg">\n<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Rachele Stermieri · Consulente finanziaria","url":"${DOMINIO}/","telephone":"${TELEFONO}","email":"rachele.stermieri@bancamediolanum.it","image":"${DOMINIO}/img/rachele-ritratto.jpg","areaServed":"IT","slogan":"I tuoi progetti meritano un piano."}</script>`,
   corpo: b => `
 <section class="eroe">
-  <div class="eroe-foto" aria-hidden="true"><img src="${b}img/rachele-ritratto.jpg" alt="" width="1021" height="1540" fetchpriority="high"></div>
+  <div class="eroe-foto" aria-hidden="true"><img src="${b}img/rachele-primo-piano.jpg" alt="" width="983" height="983" fetchpriority="high"></div>
   <div class="eroe-velo" aria-hidden="true"></div>
   <div class="contenitore eroe-testo">
     <p class="occhiello entra"><span class="solo-largo">Rachele Stermieri · </span>Consulente finanziaria</p>
@@ -465,7 +465,7 @@ generate.push(pagina({
 </section>
 ${CALCOLATORE}
 <section class="banda">
-  <div class="banda-foto" aria-hidden="true"><img src="${b}img/rachele-primo-piano.jpg" alt="" width="983" height="983" loading="lazy"></div>
+  <div class="banda-foto" aria-hidden="true"><img src="${b}img/rachele-ritratto.jpg" alt="" width="1021" height="1540" loading="lazy"></div>
   <div class="contenitore banda-testo">
     <h2 class="compare">Ogni progetto inizia da <em>una conversazione.</em></h2>
     <p class="compare d1">Raccontami cosa desideri realizzare: insieme possiamo iniziare a costruire un percorso.</p>
