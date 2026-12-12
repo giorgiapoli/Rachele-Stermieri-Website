@@ -956,3 +956,26 @@ body.home.menu-aperto .apri-menu span{background:transparent}
 .banda-foto::after{display:none}
 @media (max-width:900px){.banda-foto img{object-position:50% 14%}}
 @media (min-width:901px){.eroe-foto{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 34%);mask-image:linear-gradient(90deg,transparent 0%,#000 34%)}}
+
+/* Apertura su telefono e tablet: foto più alta e meno coperta */
+@media (max-width:900px){
+  .eroe{min-height:clamp(620px,100svh,740px)}
+  .eroe-foto{top:-8%;bottom:auto;height:72%}
+  .eroe-foto img{object-position:50% 0%}
+  .eroe-velo{background:linear-gradient(180deg,rgba(0,50,79,.55) 0%,rgba(0,50,79,0) 14%,rgba(0,50,79,0) 46%,rgba(0,50,79,.85) 56%,#00324F 62%,#00324F 100%)}
+  .eroe-testo{padding-bottom:32px}
+  .eroe .occhiello{display:none}
+  .eroe h1{font-size:clamp(38px,10.4vw,50px)}
+  .eroe-sotto{font-size:16px;margin-top:10px;text-wrap:balance}
+  .eroe .azioni{margin-top:18px}
+}
+
+/* Tablet in verticale: come su computer, foto a destra e testo a sinistra */
+@media (min-width:601px) and (max-width:900px){
+  .eroe{min-height:clamp(620px,100svh,720px)}
+  .eroe-foto{left:auto;right:0;top:0;bottom:0;width:62%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 34%);mask-image:linear-gradient(90deg,transparent 0%,#000 34%)}
+  .eroe-foto img{object-position:50% 40%}
+  .eroe-velo{background:linear-gradient(90deg,#00324F 0%,#00324F 34%,rgba(0,50,79,.82) 46%,rgba(0,50,79,.15) 72%,rgba(0,50,79,0) 100%),linear-gradient(180deg,rgba(0,50,79,.35) 0%,transparent 25%,transparent 70%,rgba(0,50,79,.55) 100%)}
+  .eroe h1{font-size:clamp(44px,6.4vw,54px)}
+  .eroe .azioni .btn{width:auto}
+}
