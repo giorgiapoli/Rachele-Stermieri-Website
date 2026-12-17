@@ -979,3 +979,10 @@ body.home.menu-aperto .apri-menu span{background:transparent}
   .eroe h1{font-size:clamp(44px,6.4vw,54px)}
   .eroe .azioni .btn{width:auto}
 }
+
+/* Apertura con mezzo busto (più distante, camicia visibile) */
+.eroe-foto img{object-position:50% 38%}
+.chi-blocco .arco img{object-position:50% 25%}
+@media (max-width:640px){
+  .eroe-velo{background:linear-gradient(180deg,rgba(0,50,79,.5) 0%,rgba(0,50,79,0) 14%,rgba(0,50,79,0) 54%,rgba(0,50,79,.85) 62%,#00324F 67%,#00324F 100%)}
+}
