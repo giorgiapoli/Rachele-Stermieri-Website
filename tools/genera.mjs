@@ -429,10 +429,10 @@ generate.push(pagina({
   percorso: '', classe: 'home', script: ['calcolatore.js'],
   titolo: 'Rachele Stermieri · Consulente finanziaria — I tuoi progetti meritano un piano',
   descrizione: 'Rachele Stermieri, consulente finanziaria. Risparmio, investimenti, previdenza, protezione, mutui e pianificazione patrimoniale: un percorso costruito intorno a te, in presenza e online.',
-  stato: `\n<link rel="preload" as="image" href="img/rachele-lontano.jpg">\n<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Rachele Stermieri · Consulente finanziaria","url":"${DOMINIO}/","telephone":"${TELEFONO}","email":"rachele.stermieri@bancamediolanum.it","image":"${DOMINIO}/img/rachele-ritratto.jpg","areaServed":"IT","slogan":"I tuoi progetti meritano un piano."}</script>`,
+  stato: `\n<link rel="preload" as="image" href="img/rachele-lontano-2.jpg">\n<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Rachele Stermieri · Consulente finanziaria","url":"${DOMINIO}/","telephone":"${TELEFONO}","email":"rachele.stermieri@bancamediolanum.it","image":"${DOMINIO}/img/rachele-ritratto.jpg","areaServed":"IT","slogan":"I tuoi progetti meritano un piano."}</script>`,
   corpo: b => `
 <section class="eroe">
-  <div class="eroe-foto" aria-hidden="true"><img src="${b}img/rachele-lontano.jpg" alt="" width="1360" height="1360" fetchpriority="high"></div>
+  <div class="eroe-foto" aria-hidden="true"><img src="${b}img/rachele-lontano-2.jpg" alt="" width="1500" height="1700" fetchpriority="high"></div>
   <div class="eroe-velo" aria-hidden="true"></div>
   <div class="contenitore eroe-testo">
     <p class="occhiello entra"><span class="solo-largo">Rachele Stermieri · </span>Consulente finanziaria</p>
@@ -486,7 +486,7 @@ ${testaPagina(b, { briciole: [['Chi sono']], occhiello: 'Chi sono', titolo: 'Pri
 
 <section class="sezione chi-blocco">
   <div class="contenitore">
-    <figure class="arco compare"><img src="${b}img/rachele-chi-sono-2.jpg" alt="Rachele Stermieri" width="1256" height="1390"></figure>
+    <figure class="arco compare"><img src="${b}img/rachele-chi-sono-4.jpg" alt="Rachele Stermieri" width="1500" height="1580"></figure>
     <div class="testo compare d1">
       <h2>Il mio lavoro parte <em>dalle persone, non dai prodotti.</em></h2>
       <p>Ogni persona ha una storia, delle esigenze e dei desideri diversi. Per questo il primo incontro è dedicato ad ascoltarti. Poi costruiamo insieme un percorso coerente con ciò che desideri, e lo seguiamo nel tempo.</p>

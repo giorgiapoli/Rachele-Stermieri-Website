@@ -986,3 +986,4 @@ body.home.menu-aperto .apri-menu span{background:transparent}
 @media (max-width:640px){
   .eroe-velo{background:linear-gradient(180deg,rgba(0,50,79,.5) 0%,rgba(0,50,79,0) 14%,rgba(0,50,79,0) 54%,rgba(0,50,79,.85) 62%,#00324F 67%,#00324F 100%)}
 }
+@media (min-width:901px){.eroe-foto img{object-position:50% 100%}}
